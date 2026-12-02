@@ -7,11 +7,11 @@ Run this after the review fixes and before the merge.
 2. Compare each mistake with the log at the end of this file.
    - If it is not in the log, add it as one line.
    - If it is in the log, it has happened twice. Add the correction to `AGENTS.md` or
-     `docs/REVIEW.md`, or suggest a change to `docs/STANDARDS.md` for the person to make.
-     If a tool can catch it, add it to the checks instead. Then remove its line from the
-     log.
+     `docs/agents/REVIEW.md`, or suggest a change to `docs/agents/STANDARDS.md` for the
+     person to make. If a tool can catch it, add it to the checks instead. Then remove its
+     line from the log.
 3. Remove any instruction that is out of date. Don't remove or weaken a check; ask first,
-   as `docs/CHECKS.md` says.
+   as `docs/agents/CHECKS.md` says.
 4. Improve this file, so that the next round makes a better change. Keep this as the last
    step.
 

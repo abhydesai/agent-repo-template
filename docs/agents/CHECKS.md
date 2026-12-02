@@ -27,7 +27,7 @@ up the equivalent checks and confirm the tools with the user.
 ## Configuration
 
 - Set the line length to 90 characters in Prettier and in ruff, to match
-  `docs/STANDARDS.md`.
+  `docs/agents/STANDARDS.md`.
 
 ## Hooks
 

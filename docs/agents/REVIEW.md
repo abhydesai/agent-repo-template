@@ -8,7 +8,7 @@ without the author's reasoning.
 
 - The change does what was asked, and nothing that was not asked.
 - The logic is correct, including the edge and error cases.
-- The code follows `docs/STANDARDS.md`.
+- The code follows `docs/agents/STANDARDS.md`.
 - The tests cover what is likely to break in this change.
 - No check was weakened or skipped to make the change pass.
 
@@ -22,4 +22,4 @@ is a suggestion.
 ## After the review
 
 Fix every finding that must be fixed, then run `npm run check` again. Then follow
-`docs/IMPROVE.md`.
+`docs/agents/IMPROVE.md`.

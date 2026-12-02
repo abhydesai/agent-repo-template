@@ -7,7 +7,7 @@ If `docs/SPEC.md` is still empty, do these first, in order:
 1. Ask the user what the app is and who it is for.
 2. Write `docs/SPEC.md` and `docs/TECH_STACK.md` from the answers, and have the user
    confirm them.
-3. Set up the checks, hooks and CI as described in `docs/CHECKS.md`.
+3. Set up the checks, hooks and CI as described in `docs/agents/CHECKS.md`.
 4. Delete this section.
 
 ## Before a change
@@ -20,11 +20,11 @@ If `docs/SPEC.md` is still empty, do these first, in order:
 - If the work needs a spec or will take more than one session, create its file in
   `docs/work/` as described in `docs/work/README.md`.
 - If `npm run check`, the hooks or the CI workflow do not exist yet, set them up as
-  described in `docs/CHECKS.md`.
+  described in `docs/agents/CHECKS.md`.
 
 ## During a change
 
-- Follow the coding standards in `docs/STANDARDS.md`.
+- Follow the coding standards in `docs/agents/STANDARDS.md`.
 - Keep the work's file in `docs/work/` current.
 - When the user decides for or against something, add an entry to `docs/DECISIONS.md`.
 - Update `docs/SPEC.md` in the same change that alters how the app works, and
@@ -34,8 +34,8 @@ If `docs/SPEC.md` is still empty, do these first, in order:
 
 - Run `npm run check`. Fix what the checks find, without weakening any rule. If a rule
   doesn't suit this project, ask first.
-- Review the change as described in `docs/REVIEW.md` and fix the findings.
-- Follow `docs/IMPROVE.md`.
+- Review the change as described in `docs/agents/REVIEW.md` and fix the findings.
+- Follow `docs/agents/IMPROVE.md`.
 - Close the work's file in `docs/work/`: move what lasts into `docs/SPEC.md` and
   `docs/DECISIONS.md`, then delete it.
 
