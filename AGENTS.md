@@ -1,0 +1,43 @@
+# Agent instructions
+
+## Starting a new project
+
+If `SPEC.md` is still empty, do these first, in order:
+
+1. Ask the user what the app is and who it is for.
+2. Write `SPEC.md` and `TECH_STACK.md` from the answers, and have the user confirm them.
+3. Set up the checks, hooks and CI as described in `CHECKS.md`.
+4. Delete this section.
+
+## Before a change
+
+- Read `SPEC.md`, and open only the area files it links to that the change needs.
+- Use the stack in `TECH_STACK.md`. Ask before adding a framework or replacing a choice.
+- Before proposing a new approach or feature, search `DECISIONS.md` for an earlier decision
+  on it.
+- If the work needs a spec or will take more than one session, create its file in
+  `docs/work/` as described in `docs/work/README.md`.
+- If `npm run check`, the hooks or the CI workflow do not exist yet, set them up as
+  described in `CHECKS.md`.
+
+## During a change
+
+- Follow the coding standards in `STANDARDS.md`.
+- Keep the work's file in `docs/work/` current.
+- When the user decides for or against something, add an entry to `DECISIONS.md`.
+- Update `SPEC.md` in the same change that alters how the app works, and `TECH_STACK.md`
+  in the same change that adds or replaces a choice.
+
+## Before the merge
+
+- Run `npm run check`. Fix what the checks find, without weakening any rule. If a rule
+  doesn't suit this project, ask first.
+- Review the change as described in `REVIEW.md` and fix the findings.
+- Follow `IMPROVE.md`.
+- Close the work's file in `docs/work/`: move what lasts into `SPEC.md` and `DECISIONS.md`,
+  then delete it.
+
+## Commits and pushes
+
+- Leave commits and pushes to the user, unless the user explicitly asks for one in a
+  specific case.
