@@ -1,8 +1,8 @@
 # Work in progress
 
-One file per piece of work that is being built: a feature, a larger fix or a refactor. Each
-file holds the spec, plan and status of that work, and lives only until the work merges.
-The files in this folder are the work in flight.
+One file per piece of work that is being built: a feature, a larger fix or a refactor.
+Each file holds the spec, plan and status of that work, and lives only until the work
+merges. The files in this folder are the work in flight.
 
 ## Keeping these files
 
@@ -12,7 +12,8 @@ The files in this folder are the work in flight.
 - Keep the file current as the work moves, so a new session can continue from it without
   the earlier conversation.
 - When the work is about to merge, move what lasts out of the file: how the app now works
-  goes into `SPEC.md`, and the decisions made go into `DECISIONS.md`. Then delete the file.
+  goes into `docs/SPEC.md`, and the decisions made go into `docs/DECISIONS.md`. Then
+  delete the file.
 
 ## File format
 

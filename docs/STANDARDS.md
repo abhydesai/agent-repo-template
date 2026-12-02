@@ -4,13 +4,16 @@ Follow these coding guidelines.
 
 ## Code
 
-- Be thoughtful and careful about naming things so that code is expressive and easy to read.
-- A file, folder or function name says what it does without opening it:
-  prefer `parse_invoice_dates.py` over `utils.py`.
+- Be thoughtful and careful about naming things so that code is expressive and easy to
+  read.
+- A file, folder or function name says what it does without opening it: prefer
+  `parse_invoice_dates.py` over `utils.py`.
 - Don't comment out unused code; delete it.
 - Favor short functions and methods with one purpose.
-- Make code readable so that only very short comments are needed, and mostly comment the why.
-- Clean abstractions with clear separation of concerns, but don't abstract before it's needed.
+- Make code readable so that only very short comments are needed, and mostly comment the
+  why.
+- Clean abstractions with clear separation of concerns, but don't abstract before it's
+  needed.
 - Write the smallest code that does the job. No options, layers or configuration nobody
   asked for.
 - Keep files to about 350 lines, comments included, and over 500 only by exception. Never

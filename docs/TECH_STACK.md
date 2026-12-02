@@ -11,4 +11,4 @@ adds or replaces a choice.
 
 One line per choice, for example the language and framework of the frontend and of the
 backend, the database, and where the app is hosted. The test, lint and format tools are in
-`CHECKS.md`.
+`docs/CHECKS.md`.

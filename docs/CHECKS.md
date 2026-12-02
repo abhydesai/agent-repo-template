@@ -26,7 +26,8 @@ up the equivalent checks and confirm the tools with the user.
 
 ## Configuration
 
-- Set the line length to 90 characters in Prettier and in ruff, to match `STANDARDS.md`.
+- Set the line length to 90 characters in Prettier and in ruff, to match
+  `docs/STANDARDS.md`.
 
 ## Hooks
 
@@ -43,15 +44,16 @@ If the coding agent doesn't support one of these hooks, tell the user.
 
 ## CI
 
-Add `.github/workflows/ci.yaml` with one job named `check` that runs on every push to any branch.
+Add `.github/workflows/ci.yaml` with one job named `check` that runs on every push to any
+branch.
 
 - It installs gitleaks and runs it across the repo first, so a leaked secret fails the run
   straight away.
 - Then it installs Node, uv and Playwright's Chromium, and runs `npm run check`.
 - If the run fails, it uploads the Playwright report.
 - Add no secrets.
-- `astral-sh/setup-uv` has no major version tags like `v10`, so use the full version number
-  of its latest release, and let it install the latest uv.
+- `astral-sh/setup-uv` has no major version tags like `v10`, so use the full version
+  number of its latest release, and let it install the latest uv.
 
 ## Fixing what the checks find
 

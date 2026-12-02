@@ -8,7 +8,7 @@ without the author's reasoning.
 
 - The change does what was asked, and nothing that was not asked.
 - The logic is correct, including the edge and error cases.
-- The code follows `STANDARDS.md`.
+- The code follows `docs/STANDARDS.md`.
 - The tests cover what is likely to break in this change.
 - No check was weakened or skipped to make the change pass.
 
@@ -16,10 +16,10 @@ Leave out what the checks already catch, such as formatting and lint.
 
 ## What to report
 
-List each finding with its file and line, what is wrong, and whether it must be fixed or is
-a suggestion.
+List each finding with its file and line, what is wrong, and whether it must be fixed or
+is a suggestion.
 
 ## After the review
 
 Fix every finding that must be fixed, then run `npm run check` again. Then follow
-`IMPROVE.md`.
+`docs/IMPROVE.md`.
