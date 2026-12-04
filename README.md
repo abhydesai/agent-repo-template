@@ -10,7 +10,7 @@ instructions that any agent can follow.
 | `AGENTS.md`                | The entry point. Most coding agents load it on their own, and it points to the other files. |
 | `docs/agents/STANDARDS.md` | Coding standards.                                                                           |
 | `docs/agents/CHECKS.md`    | The checks, hooks and CI to set up, and the default tools for them.                         |
-| `docs/agents/REVIEW.md`    | What a review of a change checks and reports.                                               |
+| `docs/agents/REVIEW.md`    | How to run the review of a change, and what it reports.                                     |
 | `docs/agents/IMPROVE.md`   | Steps the agent runs before a merge to correct repeated mistakes.                           |
 | `docs/SPEC.md`             | How the whole app works. Empty until a project fills it in.                                 |
 | `docs/TECH_STACK.md`       | The main technology choices. Empty until a project fills it in.                             |

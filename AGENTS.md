@@ -5,10 +5,22 @@
 If `docs/SPEC.md` is still empty, do these first, in order:
 
 1. Ask the user what the app is and who it is for.
-2. Write `docs/SPEC.md` and `docs/TECH_STACK.md` from the answers, and have the user
+2. Ask whether the project belongs to an organization, or has other context outside
+   this repo that a change must respect. List it in "Wider context" in this file. If
+   there is none, delete that section.
+3. Write `docs/SPEC.md` and `docs/TECH_STACK.md` from the answers, and have the user
    confirm them.
-3. Set up the checks, hooks and CI as described in `docs/agents/CHECKS.md`.
-4. Delete this section.
+4. Set up the checks, hooks and CI as described in `docs/agents/CHECKS.md`.
+5. Delete this section.
+
+## Wider context
+
+What lies outside this repo that a change here must respect: the organization the
+project belongs to, its rules and earlier decisions, related projects. Each is listed
+below as a path or a URL with a line on what it holds. Read what the change needs from
+them, and if the change would go against one, stop and ask.
+
+- Filled in when the project starts.
 
 ## Before a change
 
