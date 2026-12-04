@@ -5,6 +5,10 @@ review is made by `ai-code-review` (https://github.com/abhydesai/ai-code-review)
 sends the change to several models and reports findings. Its `README.md` says how to set
 it up.
 
+When the work is large and built in stages, suggest to the person a review at the end of
+each stage, and do not wait for the end of the work. Reviewers given too much to read at
+once can make mistakes.
+
 ## Run the review
 
 The review reads committed files only, so ask the person to commit the change first. A
