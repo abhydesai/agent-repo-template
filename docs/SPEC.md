@@ -13,7 +13,8 @@ a link to that file. A reader starts here and opens only the area files the task
 
 ## How it works
 
-The main parts of the app and how they connect.
+The main parts of the app and how they connect. An architecture diagram of the app goes
+here, with its file in `docs/images/`.
 
 ## Areas
 

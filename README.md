@@ -16,6 +16,7 @@ instructions that any agent can follow.
 | `docs/TECH_STACK.md`       | The main technology choices. Empty until a project fills it in.                             |
 | `docs/DECISIONS.md`        | A dated log of what was chosen and what was not built.                                      |
 | `docs/work/`               | One file per piece of work in progress, deleted when the work merges.                       |
+| `docs/images/`             | The images used in the documents, such as the architecture diagram in the spec.             |
 
 ## Starting a project
 
@@ -28,3 +29,9 @@ writes `docs/SPEC.md` and `docs/TECH_STACK.md` for you to confirm, and sets up t
 The default tools in `docs/agents/CHECKS.md` are for a TypeScript and React frontend with
 a Python backend. For another stack, the agent sets up the equivalent checks and confirms
 the tools with you.
+
+## Versions
+
+The version of the template is the date at the top of `AGENTS.md`, and each version has a
+git tag of the same name in this repo. A project keeps the line, so it shows which version
+the project started from. When the template changes, update the date and add the tag.

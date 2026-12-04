@@ -1,5 +1,8 @@
 # Agent instructions
 
+Started from [agent-repo-template](https://github.com/abhydesai/agent-repo-template),
+version 2026-12-04.
+
 ## Starting a new project
 
 If `docs/SPEC.md` is still empty, do these first, in order:
