@@ -11,10 +11,14 @@ If `docs/SPEC.md` is still empty, do these first, in order:
 2. Ask whether the project belongs to an organization, or has other context outside
    this repo that a change must respect. List it in "Wider context" in this file. If
    there is none, delete that section.
-3. Write `docs/SPEC.md` and `docs/TECH_STACK.md` from the answers, and have the user
+3. Ask whether the project is released to others in versions, for example a package, a
+   command-line tool or a template. If it is, create `CHANGELOG.md` and add this line
+   under "Before the merge" in this file: "Update `CHANGELOG.md` when the change is one
+   a user of the project would notice." If it is not, add neither.
+4. Write `docs/SPEC.md` and `docs/TECH_STACK.md` from the answers, and have the user
    confirm them.
-4. Set up the checks, hooks and CI as described in `docs/agents/CHECKS.md`.
-5. Delete this section.
+5. Set up the checks, hooks and CI as described in `docs/agents/CHECKS.md`.
+6. Delete this section.
 
 ## Wider context
 
