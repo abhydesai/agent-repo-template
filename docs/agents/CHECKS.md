@@ -1,6 +1,7 @@
 # Checks
 
-Set these up once, when the repo is started from this template.
+The checks, the hooks and the CI workflow this repo runs, and how to set one up if it
+is missing.
 
 These are the default tools for a TypeScript and React frontend with a Python backend. A
 repo with only a frontend or only a backend sets up only that half. For another stack, set

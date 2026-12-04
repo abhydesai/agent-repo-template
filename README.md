@@ -8,6 +8,7 @@ instructions that any agent can follow.
 | File                       | What it holds                                                                               |
 | -------------------------- | ------------------------------------------------------------------------------------------- |
 | `AGENTS.md`                | The entry point. Most coding agents load it on their own, and it points to the other files. |
+| `docs/agents/START.md`     | The steps the agent follows once to start a project. The last step deletes the file.        |
 | `docs/agents/STANDARDS.md` | Coding standards.                                                                           |
 | `docs/agents/CHECKS.md`    | The checks, hooks and CI to set up, and the default tools for them.                         |
 | `docs/agents/REVIEW.md`    | How to run the review of a change, and what it reports.                                     |
@@ -23,8 +24,10 @@ instructions that any agent can follow.
 1. Create a new repo from this template.
 2. Open a coding agent in the repo and describe the app you want to build.
 
-The agent then follows "Starting a new project" in `AGENTS.md`: it asks what the app is,
-writes `docs/SPEC.md` and `docs/TECH_STACK.md` for you to confirm, and sets up the checks.
+The agent then follows `docs/agents/START.md`. It asks about the project and about the
+way of working, gets `docs/SPEC.md` and `docs/TECH_STACK.md` written and confirmed by you,
+replaces this README with the project's own, and sets up the checks. It writes no code for
+the app until the CI workflow has passed once on GitHub.
 
 The default tools in `docs/agents/CHECKS.md` are for a TypeScript and React frontend with
 a Python backend. For another stack, the agent sets up the equivalent checks and confirms
