@@ -35,3 +35,5 @@ the tools with you.
 The version of the template is the date at the top of `AGENTS.md`, and each version has a
 git tag of the same name in this repo. A project keeps the line, so it shows which version
 the project started from. When the template changes, update the date and add the tag.
+A second version on the same day adds a number, as in `2026-12-04.1`, so a tag that
+exists is not moved.
