@@ -1,4 +1,4 @@
-# agent-repo-template
+# Agent repo template
 
 A minimal template for starting repos that coding agents work in. It holds plain Markdown
 instructions that any agent can follow.
