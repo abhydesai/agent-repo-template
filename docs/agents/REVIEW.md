@@ -14,6 +14,9 @@ once can make mistakes.
 The review reads committed files only, so ask the person to commit the change first. A
 review calls paid model APIs, so ask the person before each run.
 
+Before the first run on a change, delete an `ai-code-review-findings.json` left from an
+earlier change. The tool reads it as an earlier round of this change and counts its cost.
+
 From the `ai-code-review` folder:
 
 ```
@@ -32,3 +35,7 @@ PASS or FAIL with the reasons.
 Fix every `critical`, run `npm run check` again, and run both commands again with the same
 findings file, until `gate` prints PASS. If the review did not complete, or `gate` fails
 on the round cap, stop and tell the person. Then follow `docs/agents/IMPROVE.md`.
+
+The person may choose to merge without another round when every `critical` is fixed.
+`gate` still prints FAIL in that case, so say in the pull request what was fixed and why
+no further round was run.

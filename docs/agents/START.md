@@ -15,7 +15,7 @@ Ask these a few at a time and wait for the answers.
 - Whether the project belongs to an organization, or has other context outside this repo
   that a change must respect.
 - Whether it is released to others in versions, for example a package, a command-line
-  tool or a template.
+  tool or a template, and if so how a version is named.
 - The stack: the default tools in `docs/agents/CHECKS.md`, or another.
 - Whether it holds keys, calls paid services or handles personal data.
 - Where it runs: on the user's machine only, or deployed, and where.
@@ -45,7 +45,12 @@ headings.
 - `LICENSE`: add it if the user named a license.
 - `CHANGELOG.md`: if the project is released to others in versions, create it and add
   this line under "Before the merge" in `AGENTS.md`: "Update `CHANGELOG.md` when the
-  change is one a user of the project would notice." If it is not, add neither.
+  change is one a user of the project would notice." Also add a "Releases" section to
+  `AGENTS.md` that says how a version is cut: the form of the version, the heading it
+  gets in `CHANGELOG.md`, where the package holds the version, and the commit the tag
+  goes on. If the package format cannot hold the version as written, give the form used
+  there, for example `2026.12.4` in a Python package for the version `2026-12-04`. If the
+  project is not released in versions, add none of these.
 - `.env.example`: if the project holds keys, add it with the name of each key and no
   values.
 
