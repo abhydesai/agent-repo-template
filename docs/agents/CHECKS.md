@@ -30,6 +30,27 @@ up the equivalent checks and confirm the tools with the user.
 
 - Set the line length to 90 characters in Prettier and in ruff, to match
   `docs/agents/STANDARDS.md`.
+- Add `.gitleaks.toml` with gitleaks' default rules and the rule below. It flags a path
+  inside a person's home folder, on macOS, Linux and Windows, because such a path names
+  a person and their machine. Every gitleaks run in the commands, the hook and CI reads
+  this file.
+
+```toml
+[extend]
+useDefault = true
+
+# The match reported is the folder's name, because gitleaks' default settings pass
+# over a match that is a whole path under `/home/`.
+[[rules]]
+id = "home-folder-path"
+description = "A path inside a person's home folder"
+regex = '''(?:^|[^A-Za-z0-9._-])(?:/Users/|/home/|[A-Za-z]:[\\/]+(?i:users)[\\/]+)([A-Za-z0-9._-]+)'''
+secretGroup = 1
+
+# Folders that tools write on each machine and git ignores hold such paths.
+[[rules.allowlists]]
+paths = ['''(?:^|/)(?:\.venv|\.ruff_cache|\.pytest_cache|__pycache__)/''']
+```
 
 ## Hooks
 
