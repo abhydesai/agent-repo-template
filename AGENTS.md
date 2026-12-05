@@ -1,7 +1,7 @@
 # Agent instructions
 
 Started from [agent-repo-template](https://github.com/abhydesai/agent-repo-template),
-version 2026-12-04.6.
+version 2026-12-04.7.
 
 ## Starting a new project
 
