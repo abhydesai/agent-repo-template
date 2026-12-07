@@ -1,7 +1,7 @@
 # Starting a new project
 
 Follow these steps once, in order, when the repo is started from the template. Write no
-code for the app until step 5 is done. The last step deletes this file.
+code for the app until step 6 is done. The last step deletes this file.
 
 ## 1. Ask about the project
 
@@ -12,6 +12,9 @@ Ask these a few at a time and wait for the answers.
 - What kind of thing it is: a library, a command-line tool, a service or an app with a
   user interface.
 - Whether the repo is public or private, and under which license.
+- Which community files it gets, from the list in `docs/agents/community/README.md`: a
+  code of conduct, a contributing guide, a security policy, issue forms and a pull
+  request template.
 - Whether the project belongs to an organization, or has other context outside this repo
   that a change must respect.
 - Whether it is released to others in versions, for example a package, a command-line
@@ -33,6 +36,9 @@ Ask these a few at a time and wait for the answers.
 Each file keeps its rules, such as "Keeping this file". The answers go under its
 headings.
 
+- The template's own files: if `.github/`, `LICENSE` or `.gitattributes` came with the
+  copy, delete them. `git archive` leaves them out; a copy made another way, such as
+  GitHub's "Use this template", does not.
 - `AGENTS.md`: list the wider context under "Wider context", or delete that section if
   there is none. Write the answers on the way of working under "Before the merge" and
   "Commits and pushes".
@@ -59,11 +65,20 @@ headings.
 Set up the checks, the hooks and the CI workflow as described in
 `docs/agents/CHECKS.md`.
 
-## 5. See the CI workflow pass
+## 5. Add the community files
+
+Follow sections 2 and 3 of `docs/agents/community/README.md` for the files the user
+said yes to. If the user said no to all of them, add none.
+
+## 6. See the CI workflow pass
 
 Ask the user to commit and push the setup. Wait until the first run of the `check` job
 has passed on GitHub. If it fails, fix it before anything else.
 
-## 6. Delete the start instructions
+Then follow sections 4 and 5 of `docs/agents/community/README.md`. Section 5 applies
+also when no file was added.
 
-Delete this file and the "Starting a new project" section of `AGENTS.md`.
+## 7. Delete the start instructions
+
+Delete this file, `docs/agents/community/` if it is still there, and the "Starting a new
+project" section of `AGENTS.md`.

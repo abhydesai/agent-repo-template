@@ -1,0 +1,5 @@
+# agent-repo-template's own files. `git archive` leaves them out, so a project started
+# from the template does not get them.
+/.gitattributes export-ignore
+/.github export-ignore
+/LICENSE export-ignore
