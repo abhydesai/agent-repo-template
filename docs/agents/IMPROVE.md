@@ -3,7 +3,9 @@
 Run this after the review fixes and before the merge.
 
 1. Look at what went wrong on this change: the review's findings, what the person
-   corrected and what the checks caught.
+   corrected and what the checks caught. Log the step in how the change was made that
+   let a mistake through, not the bug itself, and only when one clearly did; most
+   mistakes need no line.
 2. Compare each mistake with the log at the end of this file.
    - If it is not in the log, add it as one line.
    - If it is in the log, it has happened twice. Add the correction to `AGENTS.md`, or
