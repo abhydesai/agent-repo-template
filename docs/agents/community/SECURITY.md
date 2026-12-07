@@ -2,9 +2,9 @@
 
 ## Reporting a vulnerability
 
-Report it privately at https://github.com/{{repo}}/security/advisories/new ("Report a
-vulnerability" under this repo's Security tab). The report stays private between you
-and the maintainer. Do not open a public issue or a pull request for it.
+Report it privately at https://github.com/{{repo}}/security/advisories/new, which is
+"Report a vulnerability" under this repo's Security tab. Only you and the maintainer can
+see the report. Do not open a public issue or a pull request for it.
 
 Say what is affected, how to reproduce it and what an attacker gains.
 <!-- if:keys -->
@@ -22,7 +22,7 @@ The code and configuration in this repo. Fixes are made to {{supported}} only.
 <!-- if:keys -->
 
 A problem in this code that leaks a key, or lets a caller do what its permissions
-forbid, is covered. So is a real key found in this repo's files or history. A
-deployment of {{project_name}} run by someone else, with its keys and data, belongs to
-whoever runs it. Report a problem with one deployment to them.
+forbid, is covered. So is a real key found in this repo's files or history. A deployment
+of {{project_name}} run by someone else, with its keys and data, is the responsibility
+of whoever runs it. Report a problem with a single deployment to them.
 <!-- end:keys -->

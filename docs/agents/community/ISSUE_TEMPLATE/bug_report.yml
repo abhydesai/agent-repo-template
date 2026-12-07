@@ -1,11 +1,11 @@
 name: Bug report
-description: Something works differently from what the README or the spec says.
+description: Something works differently from what the README or docs/SPEC.md says.
 labels: ["bug"]
 body:
   - type: markdown
     attributes:
       value: |
-        A security problem does not belong here. Report it privately, as the
+        Do not report a security problem here. Report it privately, as the
         [security policy](https://github.com/{{repo}}/security/policy) says.
   - type: textarea
     id: what-happened

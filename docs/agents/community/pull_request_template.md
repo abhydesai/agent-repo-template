@@ -1,6 +1,6 @@
 ## What changes
 
-<!-- What this changes and why, and the issue it answers, as "Closes #12". -->
+<!-- What this changes and why, and the issue it answers, written as "Closes #12". -->
 
 ## Before the merge
 
@@ -20,6 +20,7 @@
 
 ## Review
 
-<!-- Filled in by the maintainer: what `gate` printed. If it printed FAIL, what was
-fixed and why no further round was run, as docs/agents/REVIEW.md asks. -->
+<!-- Leave this section to the maintainer, who writes here what `gate` printed. If it
+printed FAIL: what was fixed and why no further round was run, as docs/agents/REVIEW.md
+asks. -->
 <!-- end:review -->

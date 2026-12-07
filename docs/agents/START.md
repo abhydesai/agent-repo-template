@@ -12,9 +12,6 @@ Ask these a few at a time and wait for the answers.
 - What kind of thing it is: a library, a command-line tool, a service or an app with a
   user interface.
 - Whether the repo is public or private, and under which license.
-- Which community files it gets, from the list in `docs/agents/community/README.md`: a
-  code of conduct, a contributing guide, a security policy, issue forms and a pull
-  request template.
 - Whether the project belongs to an organization, or has other context outside this repo
   that a change must respect.
 - Whether it is released to others in versions, for example a package, a command-line
@@ -30,6 +27,9 @@ Ask these a few at a time and wait for the answers.
 - Whether `ai-code-review` reviews each change before the merge, as
   `docs/agents/REVIEW.md` describes.
 - How the build is cut: one piece of work per session, or a plan of steps agreed first.
+- Which community files the project gets: a code of conduct, a contributing guide, a
+  security policy, issue forms and a pull request template. Ask as section 1 of
+  `docs/agents/community/README.md` says, including its follow-up question.
 
 ## 3. Write the files
 
@@ -37,7 +37,7 @@ Each file keeps its rules, such as "Keeping this file". The answers go under its
 headings.
 
 - The template's own files: if `.github/`, `LICENSE` or `.gitattributes` came with the
-  copy, delete them. `git archive` leaves them out; a copy made another way, such as
+  copy, delete them. `git archive` leaves them out. A copy made another way, such as
   GitHub's "Use this template", does not.
 - `AGENTS.md`: list the wider context under "Wider context", or delete that section if
   there is none. Write the answers on the way of working under "Before the merge" and
@@ -68,7 +68,7 @@ Set up the checks, the hooks and the CI workflow as described in
 ## 5. Add the community files
 
 Follow sections 2 and 3 of `docs/agents/community/README.md` for the files the user
-said yes to. If the user said no to all of them, add none.
+said yes to in step 2. If the user said no to all of them, add none.
 
 ## 6. See the CI workflow pass
 
@@ -76,7 +76,7 @@ Ask the user to commit and push the setup. Wait until the first run of the `chec
 has passed on GitHub. If it fails, fix it before anything else.
 
 Then follow sections 4 and 5 of `docs/agents/community/README.md`. Section 5 applies
-also when no file was added.
+even when no file was added.
 
 ## 7. Delete the start instructions
 

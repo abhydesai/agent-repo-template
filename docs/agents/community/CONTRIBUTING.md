@@ -12,21 +12,21 @@ requests are welcome, and an answer may take a while.
 - A security problem: do not open an issue. Follow [SECURITY.md](SECURITY.md).
 <!-- end:security -->
 <!-- if:keys -->
-- Never paste a key, a token or personal data into an issue or a pull request, also
-  not inside a log. Replace it with `***` first.
+- Never paste a key, a token or personal data into an issue or a pull request, not even
+  inside a log. Replace it with `***` first.
 <!-- end:keys -->
 
 ## Pull requests
 
 - For more than a small fix, open an issue first, so the work is agreed before it is
-  done. `docs/DECISIONS.md` lists what was already decided against.
+  done. `docs/DECISIONS.md` lists what was already decided, for and against.
 - One piece of work per pull request.
 <!-- if:size -->
 - At most about {{max_changed_lines}} changed lines. Split a larger change.
 <!-- end:size -->
-- Follow "Before a change" and "During a change" in [AGENTS.md](AGENTS.md). It is
-  written for coding agents and holds for people too: what to read before a change and
-  what to update with it.
+- Follow "Before a change" and "During a change" in [AGENTS.md](AGENTS.md): what to read
+  before a change and what to update with it. The file is written for coding agents,
+  and these two sections hold for people too.
 - Run `{{check_command}}` and fix what it finds, without weakening a rule. The other
   steps under "Before the merge" in `AGENTS.md` are the maintainer's.
 <!-- if:review -->
