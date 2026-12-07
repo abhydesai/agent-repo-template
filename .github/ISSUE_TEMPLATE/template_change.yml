@@ -1,0 +1,16 @@
+name: Template problem or change
+description: An instruction that is wrong or unclear, or a change to the template.
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: The file, and what an agent or a person does wrong because of it.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: The change you propose
+    validations:
+      required: false
