@@ -9,6 +9,26 @@ When the work is large and built in stages, suggest to the person a review at th
 each stage, and do not wait for the end of the work. Reviewers given too much to read at
 once can make mistakes.
 
+## Read the change first
+
+Before the first paid run on a change, read the change yourself. It costs no model API
+calls and finds the plainer defects before the paid reviewers do. Read it in a fresh
+context, or in a subagent if your agent supports it, so the read does not follow the
+author's reasoning. Give it the diff (`git diff main`) and the part of the plan or the
+work's file the change carries out, and have it report each finding with its file and
+line:
+
+- What the change does that was not asked, or what was asked and is missing.
+- Wrong logic or a missed edge case.
+- A likely break that no test covers.
+- Code that catches errors, parses text, checks paths or checks the shape of what a
+  call returned, without a comment saying it covers the normal ways things go wrong and
+  not every possible one. Without that comment, reviewers keep finding new ways it can
+  fail.
+
+Fix what you hold to be real defects, run `npm run check` and commit. Do this once per
+change, not before each later round.
+
 ## Run the review
 
 The review reads committed files only, so ask the person to commit the change first. A
