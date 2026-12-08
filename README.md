@@ -17,6 +17,7 @@ instructions that any agent can follow.
 | `docs/SPEC.md`             | How the whole app works. Empty until a project fills it in.                                 |
 | `docs/TECH_STACK.md`       | The main technology choices. Empty until a project fills it in.                             |
 | `docs/DECISIONS.md`        | A dated log of what was chosen and what was not built.                                      |
+| `docs/PROPOSED.md`         | A dated list of what has been proposed and not yet agreed.                                  |
 | `docs/work/`               | One file per piece of work in progress, deleted when the work merges.                       |
 | `docs/images/`             | The images used in the documents, such as the architecture diagram in the spec.             |
 
