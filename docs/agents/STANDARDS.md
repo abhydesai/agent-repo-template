@@ -41,6 +41,10 @@ Follow these coding guidelines.
 - Each test's name is one sentence stating what it checks.
 - Build made-up data inside the test. No network, no live files, no snapshot tests. A test
   run leaves `git status` clean.
+- A test never depends on how fast the machine is. It waits for the result it checks,
+  never for a fixed time or number of ticks, and it sets any clock or file time it
+  compares. When a test fails from timing, search the suite for the same pattern and fix
+  every case in that change.
 - A comment that says "never" or "always" is a promise that needs a test, so keep such
   comments rare.
 - Where real data exists, check the code against it by hand before the pull request, and
