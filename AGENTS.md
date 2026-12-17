@@ -52,3 +52,6 @@ them, and if the change would go against one, stop and ask.
 
 - Leave commits and pushes to the user, unless the user explicitly asks for one in a
   specific case.
+- A commit message says what the commit changes. It does not refer to a step or stage of
+  the plan by its number, such as "Step 1.3": the work's file in `docs/work/` is deleted
+  when the work is done, and the history stays.
